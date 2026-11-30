@@ -65,10 +65,10 @@ section:not(.hero){margin-top:57px}.heading{display:flex;justify-content:space-b
 }
 
 #publications, #experience {
-  max-width: 840px;
+  max-width: 900px;
   margin-inline: auto;
 }
 .papers h3 {
-  max-inline-size: 55ch;
+  max-inline-size: 59ch;
   text-wrap: pretty;
 }
