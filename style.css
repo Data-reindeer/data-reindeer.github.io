@@ -7,7 +7,7 @@ section:not(.hero){margin-top:57px}.heading{display:flex;justify-content:space-b
 #publications h2 { font-size: clamp(23px, 2.3vw, 28px); }
 #publications .heading > a, #publications small, .paperlinks { font-size: 11px; }
 .papers .meta { font-size: 11px; flex-wrap: wrap; }
-.papers .meta .honor { background: #801d36; color: #fff; border-radius: 5px; padding: 3px 8px; font-weight: 600; }
+.papers .meta .honor { color: #ac304a; font-weight: 600; }
 .bio a{color:var(--purple);text-decoration:underline;text-decoration-color:#bfabcf;text-underline-offset:3px}
 .bio strong{font-weight:700}
 
