@@ -63,3 +63,5 @@ section:not(.hero){margin-top:57px}.heading{display:flex;justify-content:space-b
   .papers article { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .paper-figure { max-width: min(100%, 280px); }
 }
+
+#publications .review-status { display: inline; margin: 0; font: normal 12px/1.4 -apple-system, sans-serif; letter-spacing: normal; color: var(--muted); }
