@@ -3,7 +3,7 @@ section:not(.hero){margin-top:57px}.heading{display:flex;justify-content:space-b
 @media(max-width:760px){.wrap{width:92%}.hero{grid-template-columns:64% 36%;min-height:340px}.intro{padding:28px 0 30px 24px}.art img{width:145%}.orgs{grid-template-columns:repeat(2,1fr)}.papers article{gap:16px}.links{gap:13px}}@media(max-width:580px){header .bar{min-height:62px}.brand{font-size:14px;gap:6px}.brand img{width:26px;height:26px}nav{gap:11px;font-size:12px}.hero{display:flex;flex-direction:column;margin-top:16px;border-radius:17px}.intro{align-self:stretch;padding:25px 22px 0}.art{height:150px;overflow:hidden}.art img{width:220px}.bio{font-size:15px}.links{margin-bottom:6px}h1{font-size:47px;margin-top:17px}h1 span{font-size:17px}.heading{padding-bottom:14px}.papers article{align-items:start;gap:12px;padding:14px 0}.orgs{grid-template-columns:1fr;gap:8px}.org{padding:10px 14px}section:not(.hero){margin-top:38px}.heading h2{font-size:30px}}@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}.art img{animation:none}}
 .org img[src$="bza.png"]{width:76px;height:auto}
 
-#publications { --thumb: min(25%, 150px); }
+#publications { --thumb: min(25%, 252px); }
 #publications h2 { font-size: clamp(23px, 2.3vw, 28px); }
 #publications .heading > a, #publications small, .paperlinks { font-size: 11px; }
 .papers .meta { font-size: 11px; flex-wrap: wrap; }
@@ -11,8 +11,8 @@ section:not(.hero){margin-top:57px}.heading{display:flex;justify-content:space-b
 .papers figure { min-width: 0; margin: 0; }
 .papers figure a {
   display: block;
-  aspect-ratio: 4 / 3;
-  padding: 5px;
+  aspect-ratio: 1991 / 648;
+  padding: 2px;
   border: 1px solid var(--line);
   border-radius: 8px;
   background: white;
@@ -23,5 +23,9 @@ section:not(.hero){margin-top:57px}.heading{display:flex;justify-content:space-b
 .papers figcaption { font-size: 11px; line-height: 1.4; color: var(--muted); margin-top: 4px; }
 .org img[src$="shlab-mark.png"] { width: 48px; }
 @media (max-width: 760px) {
-  #publications { --thumb: min(25%, 128px); }
+  #publications { --thumb: min(32%, 192px); }
+}
+@media (max-width: 580px) {
+  .papers article { grid-template-columns: minmax(0, 1fr); }
+  .papers figure { width: min(100%, 216px); }
 }
