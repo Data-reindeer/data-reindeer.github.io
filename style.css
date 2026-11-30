@@ -33,3 +33,7 @@ section:not(.hero){margin-top:57px}.heading{display:flex;justify-content:space-b
 
 .bio a{color:var(--purple);text-decoration:underline;text-decoration-color:#bfabcf;text-underline-offset:3px}
 .bio strong{font-weight:700}
+.org-details { display: grid; gap: 4px; min-width: 0; font-size: 13px; line-height: 1.4; }
+.org-details strong { font-size: 15px; font-weight: 600; }
+.org-date { color: var(--purple); font-size: 12px; }
+.org img { flex-shrink: 0; }
