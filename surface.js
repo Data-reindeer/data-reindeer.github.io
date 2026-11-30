@@ -2,7 +2,6 @@
 (() => {
   const surface = document.querySelector('.surface');
   const canvas = surface.querySelector('canvas');
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   let visible = false;
   let frame = 0;
   let previous = 0;
@@ -98,8 +97,7 @@
   function sync() {
     cancelAnimationFrame(frame);
     previous = 0;
-    if (reduced.matches) surface.classList.remove('is-live');
-    if (document.hidden || !visible || reduced.matches) return;
+    if (document.hidden || !visible) return;
     if (render === undefined) render = createRenderer();
     if (render) frame = requestAnimationFrame(draw);
   }
@@ -117,6 +115,5 @@
     visible = entry.isIntersecting;
     sync();
   }).observe(surface);
-  reduced.addEventListener('change', sync);
   document.addEventListener('visibilitychange', sync);
 })();
